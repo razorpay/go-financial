@@ -18,10 +18,10 @@ jobs:
       GOPATH: "/home/runner/go"
 
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Setup go
-        uses: actions/setup-go@v2
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version: ~1.15
 
@@ -35,7 +35,7 @@ jobs:
         run: sudo cp ./bin/golangci-lint /usr/bin/
 
       - name: Run reviewdog action setup
-        uses: reviewdog/action-setup@v1
+        uses: reviewdog/action-setup@d8a7baabd7f3e8544ee4dbde3ee41d0011c3a93f # v1.5.0
 
       - name: Run reviewdog
         env:
